@@ -1,0 +1,37 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  padding: 12px;
+}
+.top_section {
+  padding: 12px;
+  border: 1px solid;
+}
+h1 {
+  text-decoration: underline;
+  margin-bottom: 22px;
+}
+.top_section p {
+  margin-bottom: 22px;
+}
+.read_more {
+  text-decoration: none;
+}
+.img_section {
+  margin-top: 12px;
+}
+.dog_conatiner {
+  margin-bottom: 12px;
+}
+.img_section img {
+  width: 300px;
+}
+.trivia_section {
+  margin-top: 12px;
+}
+.list_container {
+  padding: 0px 18px;
+}
